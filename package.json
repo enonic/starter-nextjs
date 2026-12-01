@@ -33,6 +33,6 @@
   },
   "//": "Security override for GHSA-g3hv-75wg-m249. Remove once ESLint and its plugins depend on minimatch >=11.0.1 directly.",
   "overrides": {
-    "minimatch": "^11.0.4"
+    "minimatch": "^11.0.10"
   }
 }
